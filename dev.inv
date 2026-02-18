@@ -1,0 +1,3 @@
+[WebServer]
+172.31.18.174  ansible-user=master
+172.31.20.139  ansible-user=master
